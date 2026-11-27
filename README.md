@@ -32,9 +32,10 @@ minishopmanager/
 | Login + « Se souvenir de moi » | SharedPreferences | shared_preferences |
 | Profil « Bienvenue [username] » | Intent explicite + putExtra | Navigator + paramètre |
 | Site web / SMS | Intents implicites | — |
-| Catalogue | ListView + SimpleAdapter | ListView.separated |
+| Catalogue | RecyclerView (grille de cartes) | ListView.separated |
 | Catalogue initial | assets/produits.json | assets/produits.json |
 | Ajout de produit | SQLite (DBHelper) | Boîte de dialogue |
+| Panier + commande | CartManager + table SQLite commandes | — |
 | Promo | Notification locale | SnackBar |
 | Cycle de vie | LifeCycleActivity + Logcat | — |
 
@@ -53,7 +54,17 @@ flutter pub get
 flutter run
 ```
 
-## Captures d'écran (émulateur Pixel 7a, API 34)
+## Version finale : panier, commandes et nouveau design
+
+| Profil | Catalogue | Détail + quantité |
+| --- | --- | --- |
+| <img src="docs/captures/11_profil_v2.jpg" width="220"> | <img src="docs/captures/12_catalogue_v2.jpg" width="220"> | <img src="docs/captures/13_detail_quantite.jpg" width="220"> |
+
+| Panier | Confirmation | Mes commandes |
+| --- | --- | --- |
+| <img src="docs/captures/14_panier.jpg" width="220"> | <img src="docs/captures/16_commande_ok.jpg" width="220"> | <img src="docs/captures/17_mes_commandes.jpg" width="220"> |
+
+## Captures de la première version (émulateur Pixel 7a, API 34)
 
 | Login | Profil | Catalogue |
 | --- | --- | --- |
