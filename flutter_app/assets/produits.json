@@ -1,0 +1,9 @@
+{
+  "produits": [
+    {"nom": "Smartphone", "prix": 1200, "description": "Écran 6,5 pouces, 128 Go"},
+    {"nom": "Casque Bluetooth", "prix": 200, "description": "Réduction de bruit, 30 h d'autonomie"},
+    {"nom": "Montre connectée", "prix": 350, "description": "Suivi d'activité et notifications"},
+    {"nom": "Clavier sans fil", "prix": 90, "description": "Clavier AZERTY rechargeable"},
+    {"nom": "Souris ergonomique", "prix": 45, "description": "Capteur optique 1600 DPI"}
+  ]
+}
