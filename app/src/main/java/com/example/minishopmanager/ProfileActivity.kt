@@ -29,10 +29,16 @@ class ProfileActivity : AppCompatActivity() {
         // Récupération du username transmis par l'Intent explicite
         val username = intent.getStringExtra(LoginActivity.EXTRA_USERNAME) ?: "Utilisateur"
         findViewById<TextView>(R.id.tvWelcome).text = "Bienvenue $username"
+        findViewById<TextView>(R.id.tvAvatar).text = username.take(1).uppercase()
 
         // Navigation vers le catalogue (Intent explicite)
         findViewById<Button>(R.id.btnCatalog).setOnClickListener {
             startActivity(Intent(this, CatalogActivity::class.java))
+        }
+
+        // Historique des commandes (SQLite)
+        findViewById<Button>(R.id.btnOrders).setOnClickListener {
+            startActivity(Intent(this, OrdersActivity::class.java))
         }
 
         // Notification promo

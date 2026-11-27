@@ -34,6 +34,12 @@
         <activity
             android:name=".AddProductActivity"
             android:parentActivityName=".CatalogActivity" />
+        <activity
+            android:name=".CartActivity"
+            android:parentActivityName=".CatalogActivity" />
+        <activity
+            android:name=".OrdersActivity"
+            android:parentActivityName=".ProfileActivity" />
         <activity android:name=".LifeCycleActivity" />
     </application>
 </manifest>

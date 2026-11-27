@@ -20,4 +20,11 @@
     <string name="add_title">Nouveau produit</string>
     <string name="detail_title">Détail du produit</string>
     <string name="notif_channel">Promotions</string>
+    <string name="cart_title">Mon panier</string>
+    <string name="orders_title">Mes commandes</string>
+    <string name="btn_add_to_cart">Ajouter au panier</string>
+    <string name="btn_order">Commander</string>
+    <string name="btn_orders">Mes commandes</string>
+    <string name="cart_empty">Votre panier est vide</string>
+    <string name="orders_empty">Aucune commande pour le moment</string>
 </resources>
