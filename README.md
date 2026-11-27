@@ -1,6 +1,8 @@
 # Mini-Shop Manager — SAÉ Conception et Déploiement d'une Solution Mobile
 
 Application mobile de gestion de catalogue et de promotions pour un petit commerce.
+**Étudiant :** Rayen SAIDANI — GTIC L3, Groupe 1 — Module Développement mobile (Mme Asma AYARI)
+
 Deux versions : **Android natif (Kotlin + XML)** à la racine du dépôt, et **Flutter (Dart)** dans `flutter_app/`.
 
 ## Structure du dépôt
@@ -50,3 +52,21 @@ flutter create .
 flutter pub get
 flutter run
 ```
+
+## Captures d'écran (émulateur Pixel 7a, API 34)
+
+| Login | Profil | Catalogue |
+| --- | --- | --- |
+| <img src="docs/captures/01_login.jpg" width="220"> | <img src="docs/captures/02_profil.jpg" width="220"> | <img src="docs/captures/03_catalogue.jpg" width="220"> |
+
+| Ajout de produit | Catalogue + SQLite | Détail produit |
+| --- | --- | --- |
+| <img src="docs/captures/04_ajout_produit.jpg" width="220"> | <img src="docs/captures/05_catalogue_sqlite.jpg" width="220"> | <img src="docs/captures/06_detail.jpg" width="220"> |
+
+| Permission notification | Promo envoyée | Cycle de vie |
+| --- | --- | --- |
+| <img src="docs/captures/07_permission_notif.jpg" width="220"> | <img src="docs/captures/08_promo_envoyee.jpg" width="220"> | <img src="docs/captures/09_cycle_de_vie.jpg" width="220"> |
+
+## Portfolio
+
+Le portfolio complet de la SAÉ est disponible ici : [docs/Portfolio_SAE_MiniShopManager_Rayen_SAIDANI.pdf](docs/Portfolio_SAE_MiniShopManager_Rayen_SAIDANI.pdf)
