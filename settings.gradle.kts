@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "MiniShopManager"
 include(":app")
+include(":covoiturage")

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Notification de confirmation de réservation (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_car"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Covoit">
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".HomeActivity" />
+        <activity
+            android:name=".TripsActivity"
+            android:parentActivityName=".HomeActivity" />
+        <activity
+            android:name=".TripDetailActivity"
+            android:parentActivityName=".TripsActivity" />
+        <activity
+            android:name=".PublishTripActivity"
+            android:parentActivityName=".HomeActivity" />
+        <activity
+            android:name=".ReservationsActivity"
+            android:parentActivityName=".HomeActivity" />
+    </application>
+</manifest>

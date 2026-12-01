@@ -1,0 +1,11 @@
+{
+  "trajets": [
+    {"depart": "Tunis", "arrivee": "Sousse", "date": "05/12/2026", "heure": "08:00", "places": 3, "prix": 15, "conducteur": "Amine B.", "telephone": "22111222"},
+    {"depart": "Tunis", "arrivee": "Sfax", "date": "05/12/2026", "heure": "07:30", "places": 2, "prix": 25, "conducteur": "Sarra K.", "telephone": "55333444"},
+    {"depart": "Ariana", "arrivee": "Hammamet", "date": "06/12/2026", "heure": "10:00", "places": 4, "prix": 10, "conducteur": "Youssef M.", "telephone": "98555666"},
+    {"depart": "Sousse", "arrivee": "Monastir", "date": "06/12/2026", "heure": "17:15", "places": 3, "prix": 5, "conducteur": "Ines T.", "telephone": "21777888"},
+    {"depart": "Tunis", "arrivee": "Bizerte", "date": "07/12/2026", "heure": "09:00", "places": 2, "prix": 8, "conducteur": "Karim H.", "telephone": "50999000"},
+    {"depart": "Sfax", "arrivee": "Djerba", "date": "08/12/2026", "heure": "14:00", "places": 3, "prix": 20, "conducteur": "Mariem S.", "telephone": "29123456"},
+    {"depart": "Tunis", "arrivee": "Sousse", "date": "08/12/2026", "heure": "18:30", "places": 1, "prix": 14, "conducteur": "Hedi R.", "telephone": "97654321"}
+  ]
+}

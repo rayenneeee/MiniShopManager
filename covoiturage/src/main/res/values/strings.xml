@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">CovoitGo</string>
+    <string name="login_title">Connexion</string>
+    <string name="hint_name">Nom complet</string>
+    <string name="hint_phone">Téléphone</string>
+    <string name="role_passenger">Passager</string>
+    <string name="role_driver">Conducteur</string>
+    <string name="remember_me">Se souvenir de moi</string>
+    <string name="btn_login">Commencer</string>
+    <string name="search_title">Où allez-vous ?</string>
+    <string name="label_from">Départ</string>
+    <string name="label_to">Arrivée</string>
+    <string name="btn_search">Rechercher un trajet</string>
+    <string name="btn_publish">Proposer un trajet</string>
+    <string name="btn_reservations">Mes réservations</string>
+    <string name="btn_logout">Déconnexion</string>
+    <string name="trips_title">Trajets disponibles</string>
+    <string name="detail_title">Détail du trajet</string>
+    <string name="publish_title">Proposer un trajet</string>
+    <string name="reservations_title">Mes réservations</string>
+    <string name="btn_reserve">Réserver</string>
+    <string name="btn_call">Appeler</string>
+    <string name="btn_sms">SMS</string>
+    <string name="btn_pick_date">Choisir la date</string>
+    <string name="btn_pick_time">Choisir l\'heure</string>
+    <string name="hint_seats">Nombre de places</string>
+    <string name="hint_price">Prix par place (DT)</string>
+    <string name="btn_publish_confirm">Publier le trajet</string>
+    <string name="no_trips">Aucun trajet trouvé pour cette recherche</string>
+    <string name="no_reservations">Aucune réservation pour le moment</string>
+    <string name="notif_channel">Réservations</string>
+</resources>

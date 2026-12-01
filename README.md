@@ -5,6 +5,13 @@ Application mobile de gestion de catalogue et de promotions pour un petit commer
 
 Deux versions : **Android natif (Kotlin + XML)** à la racine du dépôt, et **Flutter (Dart)** dans `flutter_app/`.
 
+## Mise en situation : application de covoiturage CovoitGo
+
+Le module **`covoiturage/`** contient une deuxième application Android (Kotlin + XML), réalisée comme cas d'usage personnel :
+connexion passager / conducteur, recherche de trajets entre villes tunisiennes, publication d'un trajet (DatePicker / TimePicker),
+réservation de places (transaction SQLite), appel / SMS du conducteur (Intents implicites), notification et annulation.
+Dans Android Studio, choisir la configuration **covoiturage** à côté de **app** puis **Run ▶**.
+
 ## Structure du dépôt
 
 ```
