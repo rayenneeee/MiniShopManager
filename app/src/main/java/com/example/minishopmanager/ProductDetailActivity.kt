@@ -27,10 +27,11 @@ class ProductDetailActivity : AppCompatActivity() {
             prix = intent.getDoubleExtra("prix", 0.0),
             description = intent.getStringExtra("description").orEmpty(),
             source = intent.getStringExtra("source") ?: "",
-            image = intent.getStringExtra("image") ?: "box"
+            image = intent.getStringExtra("image") ?: "box",
+            photo = intent.getStringExtra("photo").orEmpty()
         )
 
-        findViewById<ImageView>(R.id.ivProduct).setImageResource(produit.imageRes)
+        PhotoLoader.charger(findViewById(R.id.ivProduct), produit.photoSource, produit.imageRes)
         findViewById<TextView>(R.id.tvDetailName).text = produit.nom
         findViewById<TextView>(R.id.tvDetailPrice).text = produit.prixFormate()
         findViewById<TextView>(R.id.tvDetailDescription).text =

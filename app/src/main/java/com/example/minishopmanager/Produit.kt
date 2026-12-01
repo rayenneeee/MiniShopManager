@@ -4,6 +4,7 @@ package com.example.minishopmanager
  * Modèle de données d'un produit du catalogue.
  * source = "JSON" (catalogue initial) ou "SQLite" (ajouté par l'utilisateur).
  * image = clé de l'illustration (phone, headset, watch, keyboard, mouse, box).
+ * photo = URL de la photo réelle (Wikimedia Commons) ; vide = recherche Wikipédia par nom.
  */
 data class Produit(
     val id: Int = 0,
@@ -11,8 +12,13 @@ data class Produit(
     val prix: Double,
     val description: String = "",
     val source: String = "SQLite",
-    val image: String = "box"
+    val image: String = "box",
+    val photo: String = ""
 ) {
+    /** Source de la photo : URL du JSON, sinon photo de l'article Wikipédia du même nom. */
+    val photoSource: String
+        get() = photo.ifBlank { "wiki:$nom" }
+
     /** Illustration (vector drawable) associée au produit. */
     val imageRes: Int
         get() = when (image) {

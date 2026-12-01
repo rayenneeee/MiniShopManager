@@ -45,3 +45,9 @@ fun lireVilles(context: Context): List<String> = try {
 } catch (e: Exception) {
     listOf("Tunis", "Sousse", "Sfax")
 }
+
+/**
+ * Photo d'une ville : image principale de son article Wikipédia (chargée par PhotoLoader).
+ * Fonctionne aussi pour les villes des trajets publiés par les utilisateurs.
+ */
+fun photoVille(ville: String): String = "wiki:$ville"

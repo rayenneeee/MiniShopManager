@@ -1,9 +1,14 @@
 {
   "produits": [
-    {"nom": "Smartphone", "prix": 1200, "description": "Écran 6,5 pouces, 128 Go", "image": "phone"},
-    {"nom": "Casque Bluetooth", "prix": 200, "description": "Réduction de bruit, 30 h d'autonomie", "image": "headset"},
-    {"nom": "Montre connectée", "prix": 350, "description": "Suivi d'activité et notifications", "image": "watch"},
-    {"nom": "Clavier sans fil", "prix": 90, "description": "Clavier AZERTY rechargeable", "image": "keyboard"},
-    {"nom": "Souris ergonomique", "prix": 45, "description": "Capteur optique 1600 DPI", "image": "mouse"}
+    {"nom": "Smartphone", "prix": 1200, "description": "Écran 6,5 pouces, 128 Go", "image": "phone",
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Android_smartphone.jpg?width=640"},
+    {"nom": "Casque Bluetooth", "prix": 200, "description": "Réduction de bruit, 30 h d'autonomie", "image": "headset",
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Afterglow_AGU.1_Wireless_Headphones.jpg?width=640"},
+    {"nom": "Montre connectée", "prix": 350, "description": "Suivi d'activité et notifications", "image": "watch",
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Smart_Watch.jpg?width=640"},
+    {"nom": "Clavier sans fil", "prix": 90, "description": "Clavier AZERTY rechargeable", "image": "keyboard",
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple-wireless-keyboard.jpg?width=640"},
+    {"nom": "Souris ergonomique", "prix": 45, "description": "Capteur optique 1600 DPI", "image": "mouse",
+     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/A_wireless_computer_mouse.jpg?width=640"}
   ]
 }

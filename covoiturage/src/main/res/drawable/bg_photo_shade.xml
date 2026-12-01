@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dégradé sombre pour garder le texte lisible sur la photo -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:angle="90" android:startColor="#CC00332E" android:centerColor="#5500332E" android:endColor="#1A000000" />
+</shape>

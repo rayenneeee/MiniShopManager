@@ -32,7 +32,7 @@ class ProductAdapter(
 
     override fun onBindViewHolder(holder: VH, position: Int) {
         val p = produits[position]
-        holder.image.setImageResource(p.imageRes)
+        PhotoLoader.charger(holder.image, p.photoSource, p.imageRes)
         holder.nom.text = p.nom
         holder.description.text = p.description.ifEmpty { "Nouveau produit" }
         holder.source.text = if (p.source == "JSON") "JSON" else "NOUVEAU"
@@ -70,7 +70,7 @@ class CartAdapter(
 
     override fun onBindViewHolder(holder: VH, position: Int) {
         val ligne = CartManager.lignes[position]
-        holder.image.setImageResource(ligne.produit.imageRes)
+        PhotoLoader.charger(holder.image, ligne.produit.photoSource, ligne.produit.imageRes)
         holder.nom.text = ligne.produit.nom
         holder.totalLigne.text =
             "${ligne.quantite} × ${ligne.produit.prixFormate()} = ${formaterPrix(ligne.total)}"

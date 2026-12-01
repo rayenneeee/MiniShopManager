@@ -61,6 +61,7 @@ class TripDetailActivity : AppCompatActivity() {
 
     private fun afficher() {
         val t = db.trajet(trajetId) ?: return finish()
+        PhotoLoader.charger(findViewById(R.id.ivDetailCity), photoVille(t.arrivee), android.R.color.transparent)
         findViewById<TextView>(R.id.tvRoute).text = "${t.depart} → ${t.arrivee}"
         findViewById<TextView>(R.id.tvWhen).text = "${t.date} à ${t.heure}"
         findViewById<TextView>(R.id.tvDetailPrice).text = "${formaterPrix(t.prix)} / place"

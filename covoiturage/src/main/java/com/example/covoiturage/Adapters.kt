@@ -3,6 +3,7 @@ package com.example.covoiturage
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
@@ -20,6 +21,8 @@ class TripAdapter(
         val prix: TextView = v.findViewById(R.id.tvPrice)
         val conducteur: TextView = v.findViewById(R.id.tvDriver)
         val places: TextView = v.findViewById(R.id.tvSeats)
+        val photo: ImageView = v.findViewById(R.id.ivCity)
+        val ville: TextView = v.findViewById(R.id.tvCityLabel)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
@@ -29,6 +32,8 @@ class TripAdapter(
 
     override fun onBindViewHolder(h: VH, position: Int) {
         val t = trajets[position]
+        PhotoLoader.charger(h.photo, photoVille(t.arrivee), R.drawable.ic_car)
+        h.ville.text = t.arrivee
         h.heure.text = t.heure
         h.date.text = t.date
         h.depart.text = t.depart
@@ -58,6 +63,8 @@ class ReservationAdapter(
         val quand: TextView = v.findViewById(R.id.tvResWhen)
         val conducteur: TextView = v.findViewById(R.id.tvResDriver)
         val annuler: View = v.findViewById(R.id.btnCancel)
+        val photo: ImageView = v.findViewById(R.id.ivResCity)
+        val ville: TextView = v.findViewById(R.id.tvResCityLabel)
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int) =
@@ -67,6 +74,8 @@ class ReservationAdapter(
 
     override fun onBindViewHolder(h: VH, position: Int) {
         val r = reservations[position]
+        PhotoLoader.charger(h.photo, photoVille(r.trajet.arrivee), R.drawable.ic_car)
+        h.ville.text = r.trajet.arrivee
         h.trajet.text = "${r.trajet.depart} → ${r.trajet.arrivee}"
         h.total.text = formaterPrix(r.total)
         h.quand.text = "${r.trajet.date} à ${r.trajet.heure} · ${r.places} place(s)"

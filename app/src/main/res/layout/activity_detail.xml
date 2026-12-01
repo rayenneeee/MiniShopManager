@@ -10,7 +10,7 @@
     <FrameLayout
         android:id="@+id/imageBox"
         android:layout_width="0dp"
-        android:layout_height="200dp"
+        android:layout_height="230dp"
         android:background="@drawable/bg_image_box"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -18,9 +18,9 @@
 
         <ImageView
             android:id="@+id/ivProduct"
-            android:layout_width="110dp"
-            android:layout_height="110dp"
-            android:layout_gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
             android:contentDescription="@string/detail_title"
             android:src="@drawable/ic_p_box" />
     </FrameLayout>

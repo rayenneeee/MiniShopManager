@@ -78,6 +78,7 @@ class CatalogActivity : AppCompatActivity() {
             putExtra("description", p.description)
             putExtra("source", p.source)
             putExtra("image", p.image)
+            putExtra("photo", p.photo)
         }
         startActivity(intent)
     }
@@ -94,7 +95,8 @@ class CatalogActivity : AppCompatActivity() {
                     prix = o.getDouble("prix"),
                     description = o.optString("description", ""),
                     source = "JSON",
-                    image = o.optString("image", "box")
+                    image = o.optString("image", "box"),
+                    photo = o.optString("photo", "")
                 )
             }
         } catch (e: Exception) {
